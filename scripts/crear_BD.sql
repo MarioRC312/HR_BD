@@ -1,0 +1,10 @@
+ -- PROYECTO: HR_BD
+ -- Autor: Mario Ruiz
+
+ --CREACIÓN DE BASES DE DATOS
+
+CREATE DATABASE CompanyDB; 
+GO
+
+CREATE DATABASE TimeTrackerDB;
+GO
